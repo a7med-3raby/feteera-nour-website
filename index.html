@@ -136,10 +136,15 @@ footer p a{text-decoration:none}
 <div class="acts"><button class="go pdfb" type="button" aria-label="تحميل المنيو PDF">تحميل المنيو PDF</button></div>
 </footer>
 <script>
-var LOGO="images/logo.jpg";
+var LOGO="logo.jpg";
 document.querySelectorAll("[data-logo]").forEach(function(i){i.src=LOGO});
-var IMG=[{s:"images/italian-pizza.jpg",a:"بيتزا إيطالي بالسجق والموتزاريلا",p:"50% 50%"},{s:"images/oriental-pizza.jpg",a:"بيتزا شرقي مقطعة بالجبنة واللحمة",p:"50% 50%"},{s:"images/savory-feteer.jpg",a:"فطير حادق مشلتت مقطع",p:"50% 50%"},{s:"images/sweet-feteer.jpg",a:"فطير مشلتت مطبّق مع عسل",p:"50% 50%"},{s:"images/burger.jpg",a:"برجر مع بطاطس مقلية",p:"35% 65%"}];
-function ph(n){return IMG[n]?'<div class="ph"><img src="'+IMG[n].s+'" alt="'+IMG[n].a+'" style="object-position:'+IMG[n].p+'"></div>':""}
+var IMG=[
+{s:"italian-pizza.jpg",a:"بيتزا إيطالي بالسجق والموتزاريلا",p:"50% 50%"},
+{s:"oriental-pizza.jpg",a:"بيتزا شرقي مقطعة بالجبنة واللحمة",p:"50% 50%"},
+{s:"savory-feteer.jpg",a:"فطير حادق مشلتت مقطع",p:"50% 50%"},
+{s:"sweet-feteer.jpg",a:"فطير مشلتت مطبّق مع عسل",p:"50% 50%"},
+{s:"burger.jpg",a:"برجر مع بطاطس مقلية",p:"35% 65%"}
+];function ph(n){return IMG[n]?'<div class="ph"><img src="'+IMG[n].s+'" alt="'+IMG[n].a+'" style="object-position:'+IMG[n].p+'"></div>':""}
 var S=["صغير","وسط","كبير"];
 var D=[
 {t:"البيتزا الإيطالي",r:[["سجق",100,120,145]]},
